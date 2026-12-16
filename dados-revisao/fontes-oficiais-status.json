@@ -1,12 +1,12 @@
 {
   "versao": 2,
-  "verificadoEm": "2026-12-16T04:36:48.888Z",
+  "verificadoEm": "2026-12-16T19:44:22.771Z",
   "frequencia": "Diariamente",
   "resumo": {
     "fontes": 240,
     "disponiveis": 161,
-    "mudancasDetectadas": 87,
-    "possiveisChamadasOuListas": 1,
+    "mudancasDetectadas": 103,
+    "possiveisChamadasOuListas": 0,
     "indisponiveis": 79
   },
   "fontes": [
@@ -106,12 +106,12 @@
       "url": "https://admission.brown.edu/first-year",
       "status": 200,
       "finalUrl": "https://admission.brown.edu/first-year",
-      "etag": "W/\"1797381217\"",
-      "lastModified": "Wed, 16 Dec 2026 00:33:37 GMT",
-      "contentLength": "12053",
+      "etag": "W/\"1797445522\"",
+      "lastModified": "Wed, 16 Dec 2026 18:25:22 GMT",
+      "contentLength": "12077",
       "disponivel": true,
       "erro": "",
-      "assinatura": "de226c068a7fab47faba",
+      "assinatura": "33fac833a4ac323cb7cc",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -124,12 +124,12 @@
       "url": "https://admission.princeton.edu/apply/first-year-application",
       "status": 404,
       "finalUrl": "https://admission.princeton.edu/apply/first-year-application",
-      "etag": "\"1797395762\"",
-      "lastModified": "Wed, 16 Dec 2026 04:36:02 GMT",
+      "etag": "\"1797450213\"",
+      "lastModified": "Wed, 16 Dec 2026 19:43:33 GMT",
       "contentLength": "69013",
       "disponivel": false,
       "erro": "",
-      "assinatura": "4c015369d5c1cbe023e2",
+      "assinatura": "ba07216de77e9639273b",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -162,10 +162,10 @@
       "finalUrl": "https://admission.umontreal.ca/admission/vous-etes/etudiant-international/",
       "etag": "",
       "lastModified": "",
-      "contentLength": "50037",
+      "contentLength": "49725",
       "disponivel": true,
       "erro": "",
-      "assinatura": "58bb3827ec0d979992c0",
+      "assinatura": "541330b38823116aa352",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -196,12 +196,12 @@
       "url": "https://admissions.cornell.edu/apply/first-year-applicants",
       "status": 200,
       "finalUrl": "https://admissions.cornell.edu/how-to-apply",
-      "etag": "W/\"1797356962\"",
-      "lastModified": "Tue, 15 Dec 2026 17:49:22 GMT",
+      "etag": "W/\"1797433421\"",
+      "lastModified": "Wed, 16 Dec 2026 15:03:41 GMT",
       "contentLength": "9920",
       "disponivel": true,
       "erro": "",
-      "assinatura": "2e0351d9cbf4962ae56c",
+      "assinatura": "dd22266e88358f264508",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -215,11 +215,11 @@
       "status": 404,
       "finalUrl": "https://admissions.dartmouth.edu/apply/first-year-applicants",
       "etag": "",
-      "lastModified": "Wed, 16 Dec 2026 04:36:02 GMT",
+      "lastModified": "Wed, 16 Dec 2026 19:32:18 GMT",
       "contentLength": "",
       "disponivel": false,
       "erro": "",
-      "assinatura": "2b9e837a038357460bbc",
+      "assinatura": "0016c922bf6098ffe371",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -252,10 +252,10 @@
       "finalUrl": "https://admissions.umich.edu/apply/first-year-applicants",
       "etag": "",
       "lastModified": "",
-      "contentLength": "5497",
+      "contentLength": "",
       "disponivel": false,
       "erro": "",
-      "assinatura": "9a7e6717520becce24cf",
+      "assinatura": "d8c07394e138a61980e2",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -314,7 +314,7 @@
         "estude-no-exterior.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": true,
+      "mudou": false,
       "nova": false,
       "indisponibilidadeNova": false
     },
@@ -324,10 +324,10 @@
       "finalUrl": "https://alunos.uminho.pt/PT/candidatos/estudantesinternacionais/Paginas/ConcursoEspecialEI.aspx",
       "etag": "",
       "lastModified": "",
-      "contentLength": "32999",
+      "contentLength": "33004",
       "disponivel": true,
       "erro": "",
-      "assinatura": "dc5943f1860e4bc8c9b1",
+      "assinatura": "c941949b8280fdc0f36a",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -378,10 +378,10 @@
       "finalUrl": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf",
       "etag": "",
       "lastModified": "",
-      "contentLength": "312",
+      "contentLength": "309",
       "disponivel": false,
       "erro": "",
-      "assinatura": "7620e6a75b35907e8c06",
+      "assinatura": "ac3416d12c45861a784a",
       "arquivos": [
         "alimentacao-e-estudos.html",
         "menu-links.js"
@@ -431,12 +431,12 @@
       "url": "https://ciencias.ulisboa.pt/estudante-internacional/candidaturas-licenciaturas",
       "status": 200,
       "finalUrl": "https://ciencias.ulisboa.pt/estudante-internacional/candidaturas-licenciaturas",
-      "etag": "W/\"g1rixtwwvn479z\"",
+      "etag": "W/\"gyg7034g3u47a0\"",
       "lastModified": "",
       "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "52a478e0857d422268a3",
+      "assinatura": "db86a89cc63be45869fc",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -449,12 +449,12 @@
       "url": "https://college.harvard.edu/admissions/apply/first-year-applicants",
       "status": 200,
       "finalUrl": "https://college.harvard.edu/admissions/apply/first-year-applicants",
-      "etag": "W/\"1797386762\"",
-      "lastModified": "Wed, 16 Dec 2026 02:06:02 GMT",
-      "contentLength": "123828",
+      "etag": "W/\"1797447207\"",
+      "lastModified": "Wed, 16 Dec 2026 18:53:27 GMT",
+      "contentLength": "123889",
       "disponivel": true,
       "erro": "",
-      "assinatura": "44c261fad654b50d1d6c",
+      "assinatura": "2e980d8dc8431b671c62",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -543,12 +543,12 @@
       "url": "https://developer.spotify.com/dashboard",
       "status": 200,
       "finalUrl": "https://developer.spotify.com/dashboard",
-      "etag": "\"1md1n1w82c63q\"",
+      "etag": "\"nqduwauv0s63q\"",
       "lastModified": "",
       "contentLength": "7910",
       "disponivel": true,
       "erro": "",
-      "assinatura": "ddedfe214fd20c7e0ccd",
+      "assinatura": "2dcbb695098e393cecf8",
       "arquivos": [
         "spotify-config.js"
       ],
@@ -653,10 +653,10 @@
       "finalUrl": "https://emec.mec.gov.br/emec/nova-index/",
       "etag": "",
       "lastModified": "",
-      "contentLength": "5422",
+      "contentLength": "5419",
       "disponivel": false,
       "erro": "",
-      "assinatura": "4b8c26bbb7735c5b417d",
+      "assinatura": "3701ed91eafa587bb67c",
       "arquivos": [
         "faculdades-publicas.html",
         "menu-links.js"
@@ -670,12 +670,12 @@
       "url": "https://escp.eu/programmes/bachelor-in-data-sciences-for-business",
       "status": 404,
       "finalUrl": "https://escp.eu/programmes/bachelor-in-data-sciences-for-business",
-      "etag": "\"1797395764\"",
-      "lastModified": "Wed, 16 Dec 2026 04:36:04 GMT",
+      "etag": "\"1797450216\"",
+      "lastModified": "Wed, 16 Dec 2026 19:43:36 GMT",
       "contentLength": "142280",
       "disponivel": false,
       "erro": "",
-      "assinatura": "6cc83f04839b44a03ef8",
+      "assinatura": "f1b17203c6f8dd7ab39c",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -718,7 +718,7 @@
         "calendario-vestibulando.js"
       ],
       "categoria": "fonte_geral",
-      "mudou": true,
+      "mudou": false,
       "nova": false,
       "indisponibilidadeNova": false
     },
@@ -744,12 +744,12 @@
       "url": "https://future.utoronto.ca/requirements-international-high-schools/",
       "status": 200,
       "finalUrl": "https://future.utoronto.ca/requirements-international-high-schools",
-      "etag": "W/\"1797391416\"",
-      "lastModified": "Wed, 16 Dec 2026 03:23:36 GMT",
-      "contentLength": "17279",
+      "etag": "W/\"1797433427\"",
+      "lastModified": "Wed, 16 Dec 2026 15:03:47 GMT",
+      "contentLength": "17282",
       "disponivel": true,
       "erro": "",
-      "assinatura": "3c09bbd5771e070013e4",
+      "assinatura": "41023048609936cb03f2",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -764,10 +764,10 @@
       "finalUrl": "https://ingresso.eear.fab.mil.br/",
       "etag": "",
       "lastModified": "",
-      "contentLength": "5308",
+      "contentLength": "5310",
       "disponivel": false,
       "erro": "",
-      "assinatura": "ee3a8a07e89bdbc105af",
+      "assinatura": "cddd81e2d3a92b39b304",
       "arquivos": [
         "calendario-vestibulando.js",
         "plano-estudos-dados.js"
@@ -799,12 +799,12 @@
       "url": "https://ingresso.ufms.br/processo/passe/",
       "status": 200,
       "finalUrl": "https://ingresso.ufms.br/processo/passe/",
-      "etag": "\"57d5-662b86fe82c4c\"",
-      "lastModified": "Wed, 16 Dec 2026 04:09:11 GMT",
-      "contentLength": "22485",
+      "etag": "\"57d3-662c5038618ea\"",
+      "lastModified": "Wed, 16 Dec 2026 19:09:27 GMT",
+      "contentLength": "22483",
       "disponivel": true,
       "erro": "",
-      "assinatura": "764e8b0d5e2e0f255d36",
+      "assinatura": "4efb989725158d4f212a",
       "arquivos": [
         "notas-vestibulares-seriados.js",
         "vestibulares-seriados.html"
@@ -818,12 +818,12 @@
       "url": "https://ingresso.ufms.br/sisu/",
       "status": 200,
       "finalUrl": "https://ingresso.ufms.br/sisu/",
-      "etag": "\"5365-662b799aa449b\"",
-      "lastModified": "Wed, 16 Dec 2026 03:09:16 GMT",
-      "contentLength": "21349",
+      "etag": "\"5364-662c51d0d88e8\"",
+      "lastModified": "Wed, 16 Dec 2026 19:16:35 GMT",
+      "contentLength": "21348",
       "disponivel": true,
       "erro": "",
-      "assinatura": "92c76ef322c935be1e13",
+      "assinatura": "4a1185e2124c3e7ce5f8",
       "arquivos": [
         "listas-espera-rj.html"
       ],
@@ -838,10 +838,10 @@
       "finalUrl": "https://journals.sagepub.com/doi/pdf/10.1177/20592043221134392",
       "etag": "",
       "lastModified": "",
-      "contentLength": "5552",
+      "contentLength": "5535",
       "disponivel": false,
       "erro": "",
-      "assinatura": "5f50a64c8e33348cd29e",
+      "assinatura": "ded3c41747a254253980",
       "arquivos": [
         "cronometro-estudos.html"
       ],
@@ -852,19 +852,19 @@
     },
     {
       "url": "https://listao.ufpe.br/",
-      "status": 0,
-      "finalUrl": "",
-      "etag": "",
-      "lastModified": "",
-      "contentLength": "",
-      "disponivel": false,
-      "erro": "Falha de conexão",
-      "assinatura": "e937a26fdde33481f805",
+      "status": 200,
+      "finalUrl": "https://listao.ufpe.br/",
+      "etag": "\"5d5d-658f091103901\"",
+      "lastModified": "Thu, 13 Aug 2026 16:55:09 GMT",
+      "contentLength": "23901",
+      "disponivel": true,
+      "erro": "",
+      "assinatura": "77a4b2cc4fe04a07a36d",
       "arquivos": [
         "listas-espera-rj.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": false,
+      "mudou": true,
       "nova": false,
       "indisponibilidadeNova": false
     },
@@ -909,11 +909,11 @@
       "status": 200,
       "finalUrl": "https://noticias.unb.br/component/agenda/agenda/5691",
       "etag": "",
-      "lastModified": "Wed, 16 Dec 2026 04:36:06 GMT",
+      "lastModified": "Wed, 16 Dec 2026 19:43:41 GMT",
       "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "9d0afd6535a499de2571",
+      "assinatura": "51fc3c4cd2ce2d22f641",
       "arquivos": [
         "calendario-vestibulando.js"
       ],
@@ -980,12 +980,12 @@
       "url": "https://portal.ufvjm.edu.br/a-universidade/formas-de-ingresso/sasi/2025",
       "status": 200,
       "finalUrl": "https://portal.ufvjm.edu.br/a-universidade/formas-de-ingresso/sasi/2025",
-      "etag": "\"||219344|pt-br|0|brasil_gov_facetada|0|1788532405.19\"",
+      "etag": "||220667|pt-br|0|brasil_gov_facetada|0|1788532405.19",
       "lastModified": "",
       "contentLength": "76012",
       "disponivel": true,
       "erro": "",
-      "assinatura": "34e64fdc73fc5babc919",
+      "assinatura": "8bd306d26badae7f2540",
       "arquivos": [
         "vestibulares-seriados.html"
       ],
@@ -998,12 +998,12 @@
       "url": "https://portal.ufvjm.edu.br/noticias/2026-periodo-eleitoral/sasi-2026-inscricoes-abertas-para-vestibular-seriado-da-ufvjm",
       "status": 200,
       "finalUrl": "https://portal.ufvjm.edu.br/noticias/2026-periodo-eleitoral/sasi-2026-inscricoes-abertas-para-vestibular-seriado-da-ufvjm",
-      "etag": "\"||220666|pt-br|0|brasil_gov_facetada|0|0|1788532405.19\"",
+      "etag": "||220667|pt-br|0|brasil_gov_facetada|0|0|1788532405.19",
       "lastModified": "",
       "contentLength": "54605",
       "disponivel": true,
       "erro": "",
-      "assinatura": "6c98362bb75e82379435",
+      "assinatura": "154c97bdf874f32e992a",
       "arquivos": [
         "notas-vestibulares-seriados.js"
       ],
@@ -1014,33 +1014,33 @@
     },
     {
       "url": "https://processodeingresso.upe.pe.gov.br/",
-      "status": 200,
-      "finalUrl": "https://processodeingresso.upe.pe.gov.br/",
-      "etag": "\"2a1be-66298750fce2f-gzip\"",
-      "lastModified": "Mon, 14 Dec 2026 13:59:58 GMT",
-      "contentLength": "17827",
-      "disponivel": true,
-      "erro": "",
-      "assinatura": "fbf68de301ddce75515c",
+      "status": 0,
+      "finalUrl": "",
+      "etag": "",
+      "lastModified": "",
+      "contentLength": "",
+      "disponivel": false,
+      "erro": "Falha de conexão",
+      "assinatura": "e937a26fdde33481f805",
       "arquivos": [
         "notas-vestibulares-seriados.js",
         "vestibulares-seriados.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": false,
+      "mudou": true,
       "nova": false,
-      "indisponibilidadeNova": false
+      "indisponibilidadeNova": true
     },
     {
       "url": "https://prograd.ufabc.edu.br/sisu",
       "status": 200,
       "finalUrl": "https://prograd.ufabc.edu.br/sisu",
       "etag": "",
-      "lastModified": "Wed, 16 Dec 2026 04:36:09 GMT",
+      "lastModified": "Wed, 16 Dec 2026 19:43:42 GMT",
       "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "a5995661a65fec9ef71b",
+      "assinatura": "d105f67289134b0f4aa8",
       "arquivos": [
         "listas-espera-rj.html"
       ],
@@ -1053,12 +1053,12 @@
       "url": "https://programmes.polytechnique.edu/en/bachelor/admissions/admissions-criteria-and-procedure",
       "status": 200,
       "finalUrl": "https://programmes.polytechnique.edu/en/bachelor/admissions/admissions-criteria-and-procedure",
-      "etag": "\"1797388182-gzip\"",
-      "lastModified": "Wed, 16 Dec 2026 02:29:42 GMT",
+      "etag": "\"1797442226-gzip\"",
+      "lastModified": "Wed, 16 Dec 2026 17:30:26 GMT",
       "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "73be81a35e8f04438457",
+      "assinatura": "49aa341e0fe8755af1f8",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -1092,10 +1092,10 @@
       "finalUrl": "https://provaopaulistaseriado.vunesp.com.br/",
       "etag": "",
       "lastModified": "",
-      "contentLength": "391",
+      "contentLength": "393",
       "disponivel": false,
       "erro": "",
-      "assinatura": "827270d17d10ed257e3a",
+      "assinatura": "b74cfbb3b38d9ccfd05d",
       "arquivos": [
         "listas-espera-rj.html",
         "notas-vestibulares-seriados.js"
@@ -1182,11 +1182,11 @@
       "status": 200,
       "finalUrl": "https://satsuite.collegeboard.org/sat/dates-deadlines",
       "etag": "",
-      "lastModified": "Tue, 15 Dec 2026 21:10:14 GMT",
+      "lastModified": "Wed, 16 Dec 2026 17:48:40 GMT",
       "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "3e84bb456c983aec8236",
+      "assinatura": "9517b61259bfbf2bf7ce",
       "arquivos": [
         "calendario-vestibulando.js"
       ],
@@ -1441,12 +1441,12 @@
       "url": "https://study.ed.ac.uk/undergraduate/applying",
       "status": 200,
       "finalUrl": "https://study.ed.ac.uk/undergraduate/applying",
-      "etag": "W/\"1797354454\"",
-      "lastModified": "Tue, 15 Dec 2026 17:07:34 GMT",
-      "contentLength": "16514",
+      "etag": "W/\"1797449666\"",
+      "lastModified": "Wed, 16 Dec 2026 19:34:26 GMT",
+      "contentLength": "16495",
       "disponivel": true,
       "erro": "",
-      "assinatura": "0a195a8e6b9d4500a2b6",
+      "assinatura": "ad927bdb44c2e1127806",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -1511,14 +1511,14 @@
     },
     {
       "url": "https://ufam.edu.br/noticias/7891-ufam-lanca-editais-das-etapas-1-2-e-3-do-processo-seletivo-continuo-psc.html",
-      "status": 200,
-      "finalUrl": "https://ufam.edu.br/noticias/7891-ufam-lanca-editais-das-etapas-1-2-e-3-do-processo-seletivo-continuo-psc.html",
+      "status": 0,
+      "finalUrl": "",
       "etag": "",
-      "lastModified": "Wed, 16 Dec 2026 04:36:11 GMT",
+      "lastModified": "",
       "contentLength": "",
-      "disponivel": true,
-      "erro": "",
-      "assinatura": "c63e72ebc7c61ce40543",
+      "disponivel": false,
+      "erro": "Falha de conexão",
+      "assinatura": "e937a26fdde33481f805",
       "arquivos": [
         "calendario-vestibulando.js",
         "notas-vestibulares-seriados.js",
@@ -1527,18 +1527,18 @@
       "categoria": "fonte_geral",
       "mudou": true,
       "nova": false,
-      "indisponibilidadeNova": false
+      "indisponibilidadeNova": true
     },
     {
       "url": "https://ufla.br/processo-de-avaliacao-seriada/",
       "status": 200,
       "finalUrl": "https://ufla.br/processo-de-avaliacao-seriada/",
       "etag": "",
-      "lastModified": "Wed, 16 Dec 2026 04:36:12 GMT",
+      "lastModified": "Wed, 16 Dec 2026 19:43:47 GMT",
       "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "ccb31831dd7b8e15d0e8",
+      "assinatura": "bdc580e38fd8a2089ed7",
       "arquivos": [
         "vestibulares-seriados.html"
       ],
@@ -1626,10 +1626,10 @@
       "finalUrl": "https://univesp.br/vestibular",
       "etag": "",
       "lastModified": "",
-      "contentLength": "5315",
+      "contentLength": "5317",
       "disponivel": false,
       "erro": "",
-      "assinatura": "8d73b1ed1f9b6fe85b02",
+      "assinatura": "951bd478d0450fc16e40",
       "arquivos": [
         "listas-espera-rj.html"
       ],
@@ -1642,12 +1642,12 @@
       "url": "https://uwaterloo.ca/future-students/international-students",
       "status": 200,
       "finalUrl": "https://uwaterloo.ca/future-students/international-students",
-      "etag": "W/\"1797368594\"",
-      "lastModified": "Tue, 15 Dec 2026 21:03:14 GMT",
-      "contentLength": "27649",
+      "etag": "W/\"1797449948\"",
+      "lastModified": "Wed, 16 Dec 2026 19:39:08 GMT",
+      "contentLength": "27647",
       "disponivel": true,
       "erro": "",
-      "assinatura": "d86628ab28d7c6ae0401",
+      "assinatura": "a1caa60cc57b65ea8bb6",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -1681,10 +1681,10 @@
       "finalUrl": "https://vestibular.fatec.sp.gov.br/",
       "etag": "",
       "lastModified": "",
-      "contentLength": "5390",
+      "contentLength": "5395",
       "disponivel": false,
       "erro": "",
-      "assinatura": "3af17313969de5e80345",
+      "assinatura": "2552e4948074b9b26277",
       "arquivos": [
         "listas-espera-rj.html"
       ],
@@ -1785,22 +1785,22 @@
     },
     {
       "url": "https://wp.ufpel.edu.br/pave/",
-      "status": 200,
-      "finalUrl": "https://wp.ufpel.edu.br/pave/",
+      "status": 0,
+      "finalUrl": "",
       "etag": "",
       "lastModified": "",
       "contentLength": "",
-      "disponivel": true,
-      "erro": "",
-      "assinatura": "a187dcf45b9ab41b7f32",
+      "disponivel": false,
+      "erro": "Falha de conexão",
+      "assinatura": "e937a26fdde33481f805",
       "arquivos": [
         "notas-vestibulares-seriados.js",
         "vestibulares-seriados.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": false,
+      "mudou": true,
       "nova": false,
-      "indisponibilidadeNova": false
+      "indisponibilidadeNova": true
     },
     {
       "url": "https://www.acessograduacao.ufrj.br/periodo-2026-1/2026-sisu-mec/termo-de-adesao-ufrj-sisu-mec-2026/2026-Termo_Adesao_586_UFRJ.pdf",
@@ -1825,11 +1825,11 @@
       "status": 200,
       "finalUrl": "https://www.admissions.caltech.edu/apply/first-year-applicants",
       "etag": "",
-      "lastModified": "Wed, 16 Dec 2026 04:33:38 GMT",
+      "lastModified": "Wed, 16 Dec 2026 19:43:50 GMT",
       "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "0eda2d95ee31acb6be73",
+      "assinatura": "2bf5d647eb356c4f37d8",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -1880,10 +1880,10 @@
       "finalUrl": "https://www.bresil.campusfrance.org/candidatura-via-etudes-en-france",
       "etag": "W/\"1797352936\"",
       "lastModified": "Tue, 15 Dec 2026 16:42:16 GMT",
-      "contentLength": "",
+      "contentLength": "17521",
       "disponivel": true,
       "erro": "",
-      "assinatura": "bff470eaeda2d0993456",
+      "assinatura": "43baaf9c85bd5c4c06fb",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -1898,10 +1898,10 @@
       "finalUrl": "https://www.bresil.campusfrance.org/graduacao-franca",
       "etag": "W/\"1797361275\"",
       "lastModified": "Tue, 15 Dec 2026 19:01:15 GMT",
-      "contentLength": "",
+      "contentLength": "14774",
       "disponivel": true,
       "erro": "",
-      "assinatura": "1daaca9fc596d9c1636f",
+      "assinatura": "a4e2def6d9b3bf87a23f",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -1924,7 +1924,7 @@
         "estude-no-exterior.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": true,
+      "mudou": false,
       "nova": false,
       "indisponibilidadeNova": false
     },
@@ -1942,7 +1942,7 @@
         "estude-no-exterior.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": true,
+      "mudou": false,
       "nova": false,
       "indisponibilidadeNova": false
     },
@@ -1969,11 +1969,11 @@
       "status": 200,
       "finalUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents.html",
       "etag": "",
-      "lastModified": "Wed, 16 Dec 2026 01:26:43 GMT",
+      "lastModified": "Wed, 16 Dec 2026 19:27:36 GMT",
       "contentLength": "10630",
       "disponivel": true,
       "erro": "",
-      "assinatura": "63f5d3de869dbf92bf64",
+      "assinatura": "93beb9669c36e5f96970",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -1987,11 +1987,11 @@
       "status": 200,
       "finalUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/prepare/designated-learning-institutions-list.html",
       "etag": "",
-      "lastModified": "Wed, 16 Dec 2026 01:02:50 GMT",
+      "lastModified": "Wed, 16 Dec 2026 19:38:56 GMT",
       "contentLength": "47169",
       "disponivel": true,
       "erro": "",
-      "assinatura": "485088dee1c9b01ff204",
+      "assinatura": "cd1649fa35e65b686d21",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -2006,10 +2006,10 @@
       "finalUrl": "https://www.cardiff.ac.uk/study/undergraduate/applying",
       "etag": "",
       "lastModified": "",
-      "contentLength": "5485",
+      "contentLength": "5478",
       "disponivel": false,
       "erro": "",
-      "assinatura": "00e893636ca5b6552c16",
+      "assinatura": "359924d3fbcfc4f330f4",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -2051,27 +2051,27 @@
         "estude-no-exterior.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": true,
+      "mudou": false,
       "nova": false,
       "indisponibilidadeNova": false
     },
     {
       "url": "https://www.comuns.uerj.br/sala-de-imprensa/vestibular",
-      "status": 0,
-      "finalUrl": "",
+      "status": 200,
+      "finalUrl": "https://www.comuns.uerj.br/sala-de-imprensa/vestibular",
       "etag": "",
       "lastModified": "",
       "contentLength": "",
-      "disponivel": false,
-      "erro": "Falha de conexão",
-      "assinatura": "e937a26fdde33481f805",
+      "disponivel": true,
+      "erro": "",
+      "assinatura": "20b1a7be797c8771a845",
       "arquivos": [
         "plano-sisu.html"
       ],
       "categoria": "fonte_geral",
       "mudou": true,
       "nova": false,
-      "indisponibilidadeNova": true
+      "indisponibilidadeNova": false
     },
     {
       "url": "https://www.comvest.unicamp.br/",
@@ -2095,12 +2095,12 @@
       "url": "https://www.concordia.ca/admissions/undergraduate/apply.html",
       "status": 200,
       "finalUrl": "https://www.concordia.ca/admissions/undergraduate/apply.html",
-      "etag": "\"1febda3ec8cdd1:0\"",
-      "lastModified": "Tue, 15 Dec 2026 23:33:07 GMT",
-      "contentLength": "20586",
+      "etag": "",
+      "lastModified": "",
+      "contentLength": "0",
       "disponivel": true,
       "erro": "",
-      "assinatura": "cc481a7c3efcd1921b10",
+      "assinatura": "df642edcac1a85be24da",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -2298,12 +2298,12 @@
       "url": "https://www.essec.edu/en/program/global-bba/",
       "status": 404,
       "finalUrl": "https://www.essec.edu/en/program/global-bba/",
-      "etag": "\"6pxvenfaa41fa7\"",
+      "etag": "\"nfdjauairu1f7t\"",
       "lastModified": "",
       "contentLength": "",
       "disponivel": false,
       "erro": "",
-      "assinatura": "34c4f7d3271615a197b1",
+      "assinatura": "d666e5f9f50fd0ce991e",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -2318,15 +2318,15 @@
       "finalUrl": "https://www.exeter.ac.uk/undergraduate-degrees/",
       "etag": "",
       "lastModified": "Tue, 10 Nov 2026 00:00:00 GMT",
-      "contentLength": "34578",
+      "contentLength": "34609",
       "disponivel": true,
       "erro": "",
-      "assinatura": "457c9a46e8fd1e99835f",
+      "assinatura": "15cb4ec9e770903bbaf2",
       "arquivos": [
         "estude-no-exterior.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": false,
+      "mudou": true,
       "nova": false,
       "indisponibilidadeNova": false
     },
@@ -2336,10 +2336,10 @@
       "finalUrl": "https://www.fab.mil.br/ingresso/",
       "etag": "",
       "lastModified": "",
-      "contentLength": "5317",
+      "contentLength": "5315",
       "disponivel": false,
       "erro": "",
-      "assinatura": "0f72d1f4ebb2a8562d8e",
+      "assinatura": "3957112c9d72964d68b8",
       "arquivos": [
         "calendario-vestibulando.js",
         "carreiras-militares.html",
@@ -2356,10 +2356,10 @@
       "finalUrl": "https://www.fab.mil.br/ingresso/cpcar/cpcar2026.html",
       "etag": "",
       "lastModified": "",
-      "contentLength": "5394",
+      "contentLength": "5395",
       "disponivel": false,
       "erro": "",
-      "assinatura": "818564b645962fd6a2eb",
+      "assinatura": "255886e2f6e8f6a76673",
       "arquivos": [
         "carreiras-militares.html"
       ],
@@ -2373,11 +2373,11 @@
       "status": 200,
       "finalUrl": "https://www.fct.unl.pt/internacional/admissao-de-estudantes-internacionais",
       "etag": "",
-      "lastModified": "Wed, 16 Dec 2026 04:24:48 +0000",
+      "lastModified": "Wed, 16 Dec 2026 18:31:44 +0000",
       "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "686812d758a75ce17fce",
+      "assinatura": "1cf0f4f584437da1569f",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -2392,10 +2392,10 @@
       "finalUrl": "https://www.france-visas.gouv.fr/en/etudier-se-former",
       "etag": "",
       "lastModified": "",
-      "contentLength": "21505",
+      "contentLength": "21501",
       "disponivel": false,
       "erro": "",
-      "assinatura": "5e7574a624556e62764c",
+      "assinatura": "985524f964ffa3fcd1a1",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -2516,12 +2516,12 @@
       "url": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/programas/bolsas-e-auxilios/eixos-de-atuacao/bolsa-permanencia",
       "status": 200,
       "finalUrl": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/programas/bolsas-e-auxilios/eixos-de-atuacao/bolsa-permanencia",
-      "etag": "W/\"5fd21-g+kSrce4Qp4beEtBLfE2ZHo/UVg:dtagent10351261123132658aslS:dtagent10351261123132658aslS\"",
+      "etag": "W/\"6023a-fe3U40BKhijmPLXbBwqUoIP3/Ms:dtagent10351261123132658aslS:dtagent10351261123132658aslS\"",
       "lastModified": "",
       "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "a348627e337260858548",
+      "assinatura": "4f2a09b5e76cd375b837",
       "arquivos": [
         "painel-bolsas.html"
       ],
@@ -2656,27 +2656,27 @@
         "acompanhamentos-nacional.js"
       ],
       "categoria": "lista_espera",
-      "mudou": true,
+      "mudou": false,
       "nova": false,
       "indisponibilidadeNova": false
     },
     {
       "url": "https://www.gov.br/mec/pt-br/acesso-a-informacao/perguntas-frequentes/fundo-de-financiamento-estudantil-fies",
-      "status": 0,
-      "finalUrl": "",
+      "status": 206,
+      "finalUrl": "https://www.gov.br/mec/pt-br/acesso-a-informacao/perguntas-frequentes/fundo-de-financiamento-estudantil-fies",
       "etag": "",
       "lastModified": "",
-      "contentLength": "",
-      "disponivel": false,
-      "erro": "Falha de conexão",
-      "assinatura": "e937a26fdde33481f805",
+      "contentLength": "1025",
+      "disponivel": true,
+      "erro": "",
+      "assinatura": "24d18be96573dbb27637",
       "arquivos": [
         "painel-bolsas.html"
       ],
       "categoria": "fonte_geral",
       "mudou": true,
       "nova": false,
-      "indisponibilidadeNova": true
+      "indisponibilidadeNova": false
     },
     {
       "url": "https://www.gov.br/mec/pt-br/assuntos/es/sistema-de-selecao-unificada-sisu",
@@ -2698,21 +2698,21 @@
     },
     {
       "url": "https://www.gov.br/mec/pt-br/prouni/prouni",
-      "status": 206,
-      "finalUrl": "https://www.gov.br/mec/pt-br/prouni/prouni",
+      "status": 0,
+      "finalUrl": "",
       "etag": "",
       "lastModified": "",
-      "contentLength": "1025",
-      "disponivel": true,
-      "erro": "",
-      "assinatura": "a25aa02f0199005fac44",
+      "contentLength": "",
+      "disponivel": false,
+      "erro": "Falha de conexão",
+      "assinatura": "e937a26fdde33481f805",
       "arquivos": [
         "painel-bolsas.html"
       ],
       "categoria": "fonte_geral",
       "mudou": true,
       "nova": false,
-      "indisponibilidadeNova": false
+      "indisponibilidadeNova": true
     },
     {
       "url": "https://www.gov.br/pt-br/servicos/ingressar-nas-forcas-armadas",
@@ -2737,12 +2737,12 @@
       "url": "https://www.gov.br/ufcg/pt-br/assuntos/noticias/2026/fevereiro/ufcg-publica-lista-de-espera-do-sisu-2026",
       "status": 200,
       "finalUrl": "https://www.gov.br/ufcg/pt-br/assuntos/noticias/2026/fevereiro/ufcg-publica-lista-de-espera-do-sisu-2026",
-      "etag": "W/\"6cd1b-bMjB+GpMczFd7y9/azGT0fU9iRY:dtagent10351261123132658aslS:dtagent10351261123132658aslS\"",
+      "etag": "W/\"6c5d9-r9cDO65mBTd2zENobCM4GJ1pvWg:dtagent10351261123132658aslS:dtagent10351261123132658aslS\"",
       "lastModified": "",
       "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "f20b8dd459017651eea5",
+      "assinatura": "a78bd5b1f47335ea6bac",
       "arquivos": [
         "listas-espera-rj.html"
       ],
@@ -2755,12 +2755,12 @@
       "url": "https://www.gov.uk/student-visa/documents-you-must-provide",
       "status": 200,
       "finalUrl": "https://www.gov.uk/student-visa/documents-you-must-provide",
-      "etag": "W/\"3a0b2644b4f1d47c817e787268fb2b79\"",
+      "etag": "W/\"013eca81b0a3bf7f4dd1df66a51cc2b9\"",
       "lastModified": "",
       "contentLength": "13602",
       "disponivel": true,
       "erro": "",
-      "assinatura": "8edc922421c1728528af",
+      "assinatura": "fcec5e9a2de7d9bf8c6a",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -2773,12 +2773,12 @@
       "url": "https://www.gov.uk/student-visa/knowledge-of-english",
       "status": 200,
       "finalUrl": "https://www.gov.uk/student-visa/knowledge-of-english",
-      "etag": "W/\"8d1e376eb403fbea50e851c508d6ffa2\"",
+      "etag": "W/\"23184e812d833d020409c769562d4c4f\"",
       "lastModified": "",
-      "contentLength": "14632",
+      "contentLength": "14637",
       "disponivel": true,
       "erro": "",
-      "assinatura": "bf70ee739df920acae80",
+      "assinatura": "1ffc4cfec3023ec20cef",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -2791,12 +2791,12 @@
       "url": "https://www.hec.edu/en/bachelor-data-society-organizations",
       "status": 404,
       "finalUrl": "https://www.hec.edu/en/bachelor-data-society-organizations",
-      "etag": "\"1797395787\"",
-      "lastModified": "Wed, 16 Dec 2026 04:36:27 GMT",
-      "contentLength": "295984",
+      "etag": "\"1797450242\"",
+      "lastModified": "Wed, 16 Dec 2026 19:44:02 GMT",
+      "contentLength": "296647",
       "disponivel": false,
       "erro": "",
-      "assinatura": "bad9531ee480b1ff7d14",
+      "assinatura": "b5ec7e500c9e133b3a59",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -2807,19 +2807,19 @@
     },
     {
       "url": "https://www.ifsp.edu.br/sisu2026",
-      "status": 403,
+      "status": 202,
       "finalUrl": "https://www.ifsp.edu.br/sisu2026",
       "etag": "",
       "lastModified": "",
-      "contentLength": "919",
-      "disponivel": false,
+      "contentLength": "0",
+      "disponivel": true,
       "erro": "",
-      "assinatura": "a028479e8eef24065638",
+      "assinatura": "14fb1d8ba0bf131f7448",
       "arquivos": [
         "listas-espera-rj.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": false,
+      "mudou": true,
       "nova": false,
       "indisponibilidadeNova": false
     },
@@ -2849,10 +2849,10 @@
       "finalUrl": "https://www.imperial.ac.uk/study/apply/undergraduate/",
       "etag": "",
       "lastModified": "",
-      "contentLength": "0",
+      "contentLength": "17185",
       "disponivel": true,
       "erro": "",
-      "assinatura": "f7aab5e6f476bade5338",
+      "assinatura": "b4e83d58a507118772a9",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -2901,12 +2901,12 @@
       "url": "https://www.kcl.ac.uk/study/undergraduate/how-to-apply",
       "status": 200,
       "finalUrl": "https://www.kcl.ac.uk/study/undergraduate/how-to-apply",
-      "etag": "W/\"15f25a-00paIaqK5uGtuclgpS6BnWtbjuc\"",
+      "etag": "W/\"15f1fa-YyvVy5SQsLiGUjiDnO1tQCWDl+c\"",
       "lastModified": "",
-      "contentLength": "231964",
+      "contentLength": "231945",
       "disponivel": true,
       "erro": "",
-      "assinatura": "6f036dc43330f3f1d207",
+      "assinatura": "4c4c1b1f382d97d1ba11",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -3029,10 +3029,10 @@
       "finalUrl": "https://www.marinha.mil.br/ciaga/",
       "etag": "",
       "lastModified": "",
-      "contentLength": "5394",
+      "contentLength": "5389",
       "disponivel": false,
       "erro": "",
-      "assinatura": "7fa8b41cb6ff7a964ce1",
+      "assinatura": "8edce7e82165c24334be",
       "arquivos": [
         "calendario-vestibulando.js",
         "plano-estudos-dados.js"
@@ -3046,12 +3046,12 @@
       "url": "https://www.mcgill.ca/undergraduate-admissions/apply/requirements",
       "status": 200,
       "finalUrl": "https://www.mcgill.ca/undergraduate-admissions/apply/requirements",
-      "etag": "\"1797348134-1\"",
-      "lastModified": "Tue, 15 Dec 2026 15:22:14 GMT",
+      "etag": "\"1797400890-1\"",
+      "lastModified": "Wed, 16 Dec 2026 06:01:30 GMT",
       "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "2e193abb02c0c95ece6f",
+      "assinatura": "c2aa082d628e49952d7c",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -3083,11 +3083,11 @@
       "status": 200,
       "finalUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/applying/how-we-assess-applications.html",
       "etag": "",
-      "lastModified": "Tue, 15 Dec 2026 14:12:37 GMT",
-      "contentLength": "15630",
+      "lastModified": "Wed, 16 Dec 2026 15:21:08 GMT",
+      "contentLength": "15625",
       "disponivel": true,
       "erro": "",
-      "assinatura": "9ef87ceb97b6c7694f88",
+      "assinatura": "e1f3e20f57d344b919ad",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -3102,10 +3102,10 @@
       "finalUrl": "https://www.ouac.on.ca/planning/how-to-apply/",
       "etag": "",
       "lastModified": "",
-      "contentLength": "5428",
+      "contentLength": "5422",
       "disponivel": false,
       "erro": "",
-      "assinatura": "fd1118b7a8159e709e98",
+      "assinatura": "a8c46d72cd3b83ecc2ef",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -3120,10 +3120,10 @@
       "finalUrl": "https://www.ox.ac.uk/admissions/undergraduate/applying-to-oxford",
       "etag": "",
       "lastModified": "",
-      "contentLength": "5516",
+      "contentLength": "5515",
       "disponivel": false,
       "erro": "",
-      "assinatura": "fe449efc0fdd2ba02b21",
+      "assinatura": "595b82d0f98dac6dd363",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -3138,10 +3138,10 @@
       "finalUrl": "https://www.ox.ac.uk/admissions/undergraduate/courses/admissions-requirements/international-qualifications",
       "etag": "",
       "lastModified": "",
-      "contentLength": "5675",
+      "contentLength": "5671",
       "disponivel": false,
       "erro": "",
-      "assinatura": "9a226927340d3ae889da",
+      "assinatura": "e6d78ea6828c2eb02c74",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -3210,16 +3210,16 @@
       "status": 200,
       "finalUrl": "https://www.qmul.ac.uk/undergraduate/apply/",
       "etag": "",
-      "lastModified": "Tue, 15 Dec 2026 06:40:52 GMT",
-      "contentLength": "52960",
+      "lastModified": "Wed, 16 Dec 2026 06:39:15 GMT",
+      "contentLength": "53207",
       "disponivel": true,
       "erro": "",
-      "assinatura": "1c80393c6827d91ced63",
+      "assinatura": "5424c3ed32a880349aa8",
       "arquivos": [
         "estude-no-exterior.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": false,
+      "mudou": true,
       "nova": false,
       "indisponibilidadeNova": false
     },
@@ -3281,12 +3281,12 @@
       "url": "https://www.sfu.ca/students/admission/apply.html",
       "status": 200,
       "finalUrl": "https://www.sfu.ca/students/admission/apply.html",
-      "etag": "\"edbf-662b863304b11-gzip\"",
-      "lastModified": "Wed, 16 Dec 2026 04:05:37 GMT",
-      "contentLength": "11780",
+      "etag": "",
+      "lastModified": "",
+      "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "ca37f0d85f9c137debd0",
+      "assinatura": "2a9ffc2d4e8cf2074a11",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -3299,12 +3299,12 @@
       "url": "https://www.sheffield.ac.uk/undergraduate/apply",
       "status": 200,
       "finalUrl": "https://sheffield.ac.uk/undergraduate/apply",
-      "etag": "\"1797353643\"",
-      "lastModified": "Tue, 15 Dec 2026 16:54:03 GMT",
+      "etag": "\"1797441548\"",
+      "lastModified": "Wed, 16 Dec 2026 17:19:08 GMT",
       "contentLength": "84198",
       "disponivel": true,
       "erro": "",
-      "assinatura": "9f34d0973c72808ab285",
+      "assinatura": "6ab6d83573437549b7a1",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -3318,11 +3318,11 @@
       "status": 200,
       "finalUrl": "https://www.sisu.ufg.br/",
       "etag": "",
-      "lastModified": "Wed, 16 Dec 2026 04:36:33 GMT",
+      "lastModified": "Wed, 16 Dec 2026 19:44:08 GMT",
       "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "dbb243864a42ea59d040",
+      "assinatura": "37f705d917307ac8d5be",
       "arquivos": [
         "listas-espera-rj.html"
       ],
@@ -3335,12 +3335,12 @@
       "url": "https://www.sorbonne-universite.fr/en/education/study-sorbonne-university/degree-seeking-students/international-application-and/campus",
       "status": 200,
       "finalUrl": "https://www.sorbonne-universite.fr/en/education/study-sorbonne-university/degree-seeking-students/international-application-and/campus",
-      "etag": "\"1797395793\"",
-      "lastModified": "Wed, 16 Dec 2026 04:36:33 GMT",
-      "contentLength": "19931",
+      "etag": "\"1797450248\"",
+      "lastModified": "Wed, 16 Dec 2026 19:44:08 GMT",
+      "contentLength": "19961",
       "disponivel": true,
       "erro": "",
-      "assinatura": "55e589b1922df4784b6e",
+      "assinatura": "fe3ff1382de90691b4a2",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -3425,12 +3425,12 @@
       "url": "https://www.ucalgary.ca/future-students/undergraduate/apply",
       "status": 200,
       "finalUrl": "https://www.ucalgary.ca/future-students/undergraduate/admissions/how-to-apply",
-      "etag": "W/\"1797380209-gzip\"",
-      "lastModified": "Wed, 16 Dec 2026 00:16:49 GMT",
+      "etag": "W/\"1797447327-gzip\"",
+      "lastModified": "Wed, 16 Dec 2026 18:55:27 GMT",
       "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "8d7a6664759249b3a438",
+      "assinatura": "5ecde95e1b0d95f2b213",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -3444,11 +3444,11 @@
       "status": 200,
       "finalUrl": "https://www.ucas.com/applying/applying-to-university/filling-in-your-ucas-application",
       "etag": "",
-      "lastModified": "Wed, 16 Dec 2026 04:36:33 GMT",
+      "lastModified": "Wed, 16 Dec 2026 19:44:09 GMT",
       "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "1262e0d31d521c192c99",
+      "assinatura": "a054afac04f90384f58b",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -3462,11 +3462,11 @@
       "status": 200,
       "finalUrl": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/personal-statement-tips-for-international-students",
       "etag": "",
-      "lastModified": "Wed, 16 Dec 2026 04:36:34 GMT",
+      "lastModified": "Wed, 16 Dec 2026 19:44:09 GMT",
       "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "c961cd52a4474eb225e2",
+      "assinatura": "d4fd84ab4ab691e8e7b6",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -3480,11 +3480,11 @@
       "status": 200,
       "finalUrl": "https://www.ucas.com/international/international-students/applying-to-university-as-an-international-student/entry-requirements-for-uk-courses",
       "etag": "",
-      "lastModified": "Wed, 16 Dec 2026 04:36:34 GMT",
+      "lastModified": "Wed, 16 Dec 2026 19:44:09 GMT",
       "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "4d1a9e67a769ee2926d6",
+      "assinatura": "151508c9c0f96cd9ccad",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -3497,17 +3497,17 @@
       "url": "https://www.ucl.ac.uk/prospective-students/undergraduate/applying-ucl",
       "status": 404,
       "finalUrl": "https://www.ucl.ac.uk/prospective-students/undergraduate/applying-ucl",
-      "etag": "W/\"1797292561-1\"",
-      "lastModified": "Mon, 14 Dec 2026 23:56:01 GMT",
+      "etag": "W/\"1797396078-1\"",
+      "lastModified": "Wed, 16 Dec 2026 04:41:18 GMT",
       "contentLength": "",
       "disponivel": false,
       "erro": "",
-      "assinatura": "9c83b8928440c0d8ce79",
+      "assinatura": "9d985dfd8eeece9183a1",
       "arquivos": [
         "estude-no-exterior.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": false,
+      "mudou": true,
       "nova": false,
       "indisponibilidadeNova": false
     },
@@ -3531,50 +3531,50 @@
     },
     {
       "url": "https://www.uerj.br/noticia/uerj-abre-inscricoes-para-o-2o-exame-de-qualificacao-do-vestibular-estadual-2027-prazo-termina-no-dia-7-de-agosto/",
-      "status": 0,
-      "finalUrl": "",
+      "status": 200,
+      "finalUrl": "https://www.uerj.br/noticia/uerj-abre-inscricoes-para-o-2o-exame-de-qualificacao-do-vestibular-estadual-2027-prazo-termina-no-dia-7-de-agosto/",
       "etag": "",
       "lastModified": "",
       "contentLength": "",
-      "disponivel": false,
-      "erro": "Falha de conexão",
-      "assinatura": "e937a26fdde33481f805",
+      "disponivel": true,
+      "erro": "",
+      "assinatura": "8dd20b5e822439115c9d",
       "arquivos": [
         "calendario-vestibulando.js"
       ],
       "categoria": "fonte_geral",
       "mudou": true,
       "nova": false,
-      "indisponibilidadeNova": true
+      "indisponibilidadeNova": false
     },
     {
       "url": "https://www.uerj.br/noticia/vestibular-uerj-2027-inscricoes-para-1o-exame-de-qualificacao-vao-ate-7-5-prova-sera-aplicada-em-junho/",
-      "status": 0,
-      "finalUrl": "",
+      "status": 200,
+      "finalUrl": "https://www.uerj.br/noticia/vestibular-uerj-2027-inscricoes-para-1o-exame-de-qualificacao-vao-ate-7-5-prova-sera-aplicada-em-junho/",
       "etag": "",
       "lastModified": "",
       "contentLength": "",
-      "disponivel": false,
-      "erro": "Falha de conexão",
-      "assinatura": "e937a26fdde33481f805",
+      "disponivel": true,
+      "erro": "",
+      "assinatura": "d9a2c3f974b60463bc29",
       "arquivos": [
         "calendario-vestibulando.js"
       ],
       "categoria": "fonte_geral",
       "mudou": true,
       "nova": false,
-      "indisponibilidadeNova": true
+      "indisponibilidadeNova": false
     },
     {
       "url": "https://www.ufam.edu.br/noticias/7529-proeg-divulga-calendario-de-matricula-da-2-chamada-da-lista-de-espera-do-sisu-2026.html",
       "status": 200,
       "finalUrl": "https://www.ufam.edu.br/noticias/7529-proeg-divulga-calendario-de-matricula-da-2-chamada-da-lista-de-espera-do-sisu-2026.html",
       "etag": "",
-      "lastModified": "Wed, 16 Dec 2026 04:36:35 GMT",
+      "lastModified": "Wed, 16 Dec 2026 19:44:11 GMT",
       "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "8c8d6192d2c140cf8597",
+      "assinatura": "1800e7bd10a3bc69c9be",
       "arquivos": [
         "listas-espera-rj.html"
       ],
@@ -3678,12 +3678,12 @@
       "url": "https://www.undergraduate.study.cam.ac.uk/apply",
       "status": 200,
       "finalUrl": "https://www.undergraduate.study.cam.ac.uk/apply",
-      "etag": "W/\"1797351485\"",
-      "lastModified": "Tue, 15 Dec 2026 16:18:05 GMT",
-      "contentLength": "50825",
+      "etag": "W/\"1797438310\"",
+      "lastModified": "Wed, 16 Dec 2026 16:25:10 GMT",
+      "contentLength": "50991",
       "disponivel": true,
       "erro": "",
-      "assinatura": "391de1834a88716b546b",
+      "assinatura": "a55bfb02435dd40ffa3e",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -3694,32 +3694,32 @@
     },
     {
       "url": "https://www.unioeste.br/portal/publicacoes-do-ingresso/publicacoes-vestibular-2027",
-      "status": 200,
-      "finalUrl": "https://www.unioeste.br/portal/publicacoes-do-ingresso/publicacoes-vestibular-2027",
+      "status": 0,
+      "finalUrl": "",
       "etag": "",
-      "lastModified": "Wed, 16 Dec 2026 04:36:37 GMT",
-      "contentLength": "0",
-      "disponivel": true,
-      "erro": "",
-      "assinatura": "9c7ca52b5e6eb206c2c2",
+      "lastModified": "",
+      "contentLength": "",
+      "disponivel": false,
+      "erro": "Falha de conexão",
+      "assinatura": "e937a26fdde33481f805",
       "arquivos": [
         "calendario-vestibulando.js"
       ],
       "categoria": "fonte_geral",
       "mudou": true,
       "nova": false,
-      "indisponibilidadeNova": false
+      "indisponibilidadeNova": true
     },
     {
       "url": "https://www.unioeste.br/portal/vestibular/publicacoes-seriado",
       "status": 200,
       "finalUrl": "https://www.unioeste.br/portal/vestibular/publicacoes-seriado",
       "etag": "",
-      "lastModified": "Wed, 16 Dec 2026 04:36:44 GMT",
+      "lastModified": "Wed, 16 Dec 2026 19:44:18 GMT",
       "contentLength": "0",
       "disponivel": true,
       "erro": "",
-      "assinatura": "08e503832d2bb927e51b",
+      "assinatura": "94555e020fae4effe602",
       "arquivos": [
         "notas-vestibulares-seriados.js",
         "vestibulares-seriados.html"
@@ -3769,12 +3769,12 @@
       "url": "https://www.unistra.fr/en/study",
       "status": 200,
       "finalUrl": "https://www.unistra.fr/en/study",
-      "etag": "W/\"1797369740\"",
-      "lastModified": "Tue, 15 Dec 2026 21:22:20 GMT",
+      "etag": "W/\"1797436340\"",
+      "lastModified": "Wed, 16 Dec 2026 15:52:20 GMT",
       "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "8a7a1196835513eeee4f",
+      "assinatura": "07c9b362bc823e6e5f7f",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -3785,14 +3785,14 @@
     },
     {
       "url": "https://www.univ-amu.fr/en/public/international-students",
-      "status": 0,
-      "finalUrl": "",
+      "status": 404,
+      "finalUrl": "https://www.univ-amu.fr/en/public/international-students",
       "etag": "",
       "lastModified": "",
       "contentLength": "",
       "disponivel": false,
-      "erro": "Falha de conexão",
-      "assinatura": "e937a26fdde33481f805",
+      "erro": "",
+      "assinatura": "ca5be70148c8b59c2b6b",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -3821,32 +3821,32 @@
     },
     {
       "url": "https://www.univ-lille.fr/international",
-      "status": 200,
-      "finalUrl": "https://international.univ-lille.fr/",
-      "etag": "W/\"114851e24fbf36ad899c743debcb2561\"",
+      "status": 0,
+      "finalUrl": "",
+      "etag": "",
       "lastModified": "",
       "contentLength": "",
-      "disponivel": true,
-      "erro": "",
-      "assinatura": "9935bcca98c7e79c2391",
+      "disponivel": false,
+      "erro": "Falha de conexão",
+      "assinatura": "e937a26fdde33481f805",
       "arquivos": [
         "estude-no-exterior.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": false,
+      "mudou": true,
       "nova": false,
-      "indisponibilidadeNova": false
+      "indisponibilidadeNova": true
     },
     {
       "url": "https://www.universite-paris-saclay.fr/en/admissions/applying-undergraduate-programmes",
       "status": 200,
       "finalUrl": "https://www.universite-paris-saclay.fr/en/admissions/applying-undergraduate-programmes",
-      "etag": "\"1797391618-gzip\"",
-      "lastModified": "Wed, 16 Dec 2026 03:26:58 GMT",
-      "contentLength": "13937",
+      "etag": "\"1797449477-gzip\"",
+      "lastModified": "Wed, 16 Dec 2026 19:31:17 GMT",
+      "contentLength": "13936",
       "disponivel": true,
       "erro": "",
-      "assinatura": "b715523a4b14424a180f",
+      "assinatura": "e586d2907592fd4734b4",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -3860,11 +3860,11 @@
       "status": 404,
       "finalUrl": "https://www.uottawa.ca/study/undergraduate-studies/application",
       "etag": "",
-      "lastModified": "Wed, 16 Dec 2026 04:36:39 GMT",
+      "lastModified": "Wed, 16 Dec 2026 19:44:13 GMT",
       "contentLength": "",
       "disponivel": false,
       "erro": "",
-      "assinatura": "bad66662727f49c59a63",
+      "assinatura": "a137d25ba9f747263bee",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -3878,11 +3878,11 @@
       "status": 200,
       "finalUrl": "https://www.up.pt/portal/pt/estudar/estudantes-internacionais/concurso-especial/",
       "etag": "",
-      "lastModified": "Wed, 16 Dec 2026 04:36:40 GMT",
+      "lastModified": "Wed, 16 Dec 2026 19:44:13 GMT",
       "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "0849304e742968dbe642",
+      "assinatura": "318f9922d13f39d6aba0",
       "arquivos": [
         "estude-no-exterior.html"
       ],
@@ -3907,7 +3907,7 @@
         "plano-estudos-dados.js"
       ],
       "categoria": "fonte_geral",
-      "mudou": true,
+      "mudou": false,
       "nova": false,
       "indisponibilidadeNova": false
     },
@@ -3936,15 +3936,15 @@
       "finalUrl": "https://www.vunesp.com.br/FMMA2501",
       "etag": "",
       "lastModified": "",
-      "contentLength": "383",
+      "contentLength": "381",
       "disponivel": false,
       "erro": "",
-      "assinatura": "fe014eaaae6e829d3bc8",
+      "assinatura": "a7755f8a15118a9774a3",
       "arquivos": [
         "listas-espera-rj.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": false,
+      "mudou": true,
       "nova": false,
       "indisponibilidadeNova": false
     },
@@ -4022,235 +4022,235 @@
     },
     {
       "url": "https://www.youtube.com/watch?v=1ALSKOrQWX0",
-      "status": 200,
+      "status": 204,
       "finalUrl": "https://www.youtube.com/watch?v=1ALSKOrQWX0",
       "etag": "",
       "lastModified": "",
-      "contentLength": "0",
+      "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "91764b5a79e3ab4b8fa2",
+      "assinatura": "9a2bd328b2959effd314",
       "arquivos": [
         "guia-enem.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": false,
+      "mudou": true,
       "nova": false,
       "indisponibilidadeNova": false
     },
     {
       "url": "https://www.youtube.com/watch?v=3KIIX1sdj4w",
-      "status": 200,
+      "status": 204,
       "finalUrl": "https://www.youtube.com/watch?v=3KIIX1sdj4w",
       "etag": "",
       "lastModified": "",
-      "contentLength": "0",
+      "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "a2dd86f131a744a33af3",
+      "assinatura": "4b2b22f77189ab924968",
       "arquivos": [
         "guia-enem.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": false,
+      "mudou": true,
       "nova": false,
       "indisponibilidadeNova": false
     },
     {
       "url": "https://www.youtube.com/watch?v=5GiIF2hWE8g",
-      "status": 200,
+      "status": 204,
       "finalUrl": "https://www.youtube.com/watch?v=5GiIF2hWE8g",
       "etag": "",
       "lastModified": "",
-      "contentLength": "0",
+      "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "6dd9ee10001815a740b8",
+      "assinatura": "f289ce791a7246e823f7",
       "arquivos": [
         "guia-enem.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": false,
+      "mudou": true,
       "nova": false,
       "indisponibilidadeNova": false
     },
     {
       "url": "https://www.youtube.com/watch?v=68cFmKRqgtI",
-      "status": 200,
+      "status": 204,
       "finalUrl": "https://www.youtube.com/watch?v=68cFmKRqgtI",
       "etag": "",
       "lastModified": "",
-      "contentLength": "0",
+      "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "5010d59b038c8a13de4f",
+      "assinatura": "99e80f7ed6a98fa1ac15",
       "arquivos": [
         "guia-enem.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": false,
+      "mudou": true,
       "nova": false,
       "indisponibilidadeNova": false
     },
     {
       "url": "https://www.youtube.com/watch?v=8-vLxm6vvEA",
-      "status": 200,
+      "status": 204,
       "finalUrl": "https://www.youtube.com/watch?v=8-vLxm6vvEA",
       "etag": "",
       "lastModified": "",
-      "contentLength": "0",
+      "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "3310c35d287ac25672db",
+      "assinatura": "39f98243b4e16ffe5715",
       "arquivos": [
         "guia-enem.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": false,
+      "mudou": true,
       "nova": false,
       "indisponibilidadeNova": false
     },
     {
       "url": "https://www.youtube.com/watch?v=cuHddXfinDE",
-      "status": 200,
+      "status": 204,
       "finalUrl": "https://www.youtube.com/watch?v=cuHddXfinDE",
       "etag": "",
       "lastModified": "",
-      "contentLength": "0",
+      "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "ba07acb1f1ae96494201",
+      "assinatura": "07b76d2ded6d1ce56e71",
       "arquivos": [
         "guia-enem.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": false,
+      "mudou": true,
       "nova": false,
       "indisponibilidadeNova": false
     },
     {
       "url": "https://www.youtube.com/watch?v=d__RCcsbpd0",
-      "status": 200,
+      "status": 204,
       "finalUrl": "https://www.youtube.com/watch?v=d__RCcsbpd0",
       "etag": "",
       "lastModified": "",
-      "contentLength": "0",
+      "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "a20fcf490984e3bc8629",
+      "assinatura": "4ac29473d9ba2ecc7350",
       "arquivos": [
         "guia-enem.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": false,
+      "mudou": true,
       "nova": false,
       "indisponibilidadeNova": false
     },
     {
       "url": "https://www.youtube.com/watch?v=D5ji5gb-ULQ",
-      "status": 200,
+      "status": 204,
       "finalUrl": "https://www.youtube.com/watch?v=D5ji5gb-ULQ",
       "etag": "",
       "lastModified": "",
-      "contentLength": "0",
+      "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "4623746c00defb870524",
+      "assinatura": "1ef429bd60b830dd8e62",
       "arquivos": [
         "guia-enem.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": false,
+      "mudou": true,
       "nova": false,
       "indisponibilidadeNova": false
     },
     {
       "url": "https://www.youtube.com/watch?v=evqLeiHT3d8",
-      "status": 200,
+      "status": 204,
       "finalUrl": "https://www.youtube.com/watch?v=evqLeiHT3d8",
       "etag": "",
       "lastModified": "",
-      "contentLength": "0",
+      "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "a0f42b55baaace6a82c2",
+      "assinatura": "7a7d0f871a59c769f2ee",
       "arquivos": [
         "guia-enem.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": false,
+      "mudou": true,
       "nova": false,
       "indisponibilidadeNova": false
     },
     {
       "url": "https://www.youtube.com/watch?v=JrcWjNQDSfo",
-      "status": 200,
+      "status": 204,
       "finalUrl": "https://www.youtube.com/watch?v=JrcWjNQDSfo",
       "etag": "",
       "lastModified": "",
-      "contentLength": "0",
+      "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "583d2f3f7b1d3ccef20b",
+      "assinatura": "1d8dde39eb71a6593068",
       "arquivos": [
         "guia-enem.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": false,
+      "mudou": true,
       "nova": false,
       "indisponibilidadeNova": false
     },
     {
       "url": "https://www.youtube.com/watch?v=PH-IVcNZ4As",
-      "status": 200,
+      "status": 204,
       "finalUrl": "https://www.youtube.com/watch?v=PH-IVcNZ4As",
       "etag": "",
       "lastModified": "",
-      "contentLength": "0",
+      "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "927dd22e11e6041bfd9d",
+      "assinatura": "d0b493c95f5bcda685c2",
       "arquivos": [
         "guia-enem.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": false,
+      "mudou": true,
       "nova": false,
       "indisponibilidadeNova": false
     },
     {
       "url": "https://www.youtube.com/watch?v=RIo3ow9TIiA",
-      "status": 200,
+      "status": 204,
       "finalUrl": "https://www.youtube.com/watch?v=RIo3ow9TIiA",
       "etag": "",
       "lastModified": "",
-      "contentLength": "0",
+      "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "7e7055269af734312f19",
+      "assinatura": "65fc5c16ba68c8d492a6",
       "arquivos": [
         "guia-enem.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": false,
+      "mudou": true,
       "nova": false,
       "indisponibilidadeNova": false
     },
     {
       "url": "https://www.youtube.com/watch?v=Rtm0cVmEwfM",
-      "status": 200,
+      "status": 204,
       "finalUrl": "https://www.youtube.com/watch?v=Rtm0cVmEwfM",
       "etag": "",
       "lastModified": "",
-      "contentLength": "0",
+      "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "dd9a83e3952a67f1c410",
+      "assinatura": "2e878d64ed0299cf139b",
       "arquivos": [
         "guia-enem.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": false,
+      "mudou": true,
       "nova": false,
       "indisponibilidadeNova": false
     },
@@ -4275,19 +4275,19 @@
     },
     {
       "url": "https://www2.gov.pt/pt/servicos/pedir-um-visto-de-residencia-para-estudo-intercambio-de-estudantes-estagio-profissional-ou-voluntariado",
-      "status": 404,
+      "status": 502,
       "finalUrl": "https://www2.gov.pt/pt/servicos/pedir-um-visto-de-residencia-para-estudo-intercambio-de-estudantes-estagio-profissional-ou-voluntariado",
       "etag": "",
       "lastModified": "",
       "contentLength": "",
       "disponivel": false,
       "erro": "",
-      "assinatura": "8a88247551875511ee6c",
+      "assinatura": "3f56b39548ec1f535823",
       "arquivos": [
         "estude-no-exterior.html"
       ],
       "categoria": "fonte_geral",
-      "mudou": false,
+      "mudou": true,
       "nova": false,
       "indisponibilidadeNova": false
     },
@@ -4388,10 +4388,10 @@
       "finalUrl": "https://www3.unicentro.br/vestibular/category/destaques/destaques-pac/",
       "etag": "",
       "lastModified": "",
-      "contentLength": "29272",
+      "contentLength": "29268",
       "disponivel": true,
       "erro": "",
-      "assinatura": "cc15ab908c3b47d3acd7",
+      "assinatura": "2a454198a9add5bd7dd0",
       "arquivos": [
         "vestibulares-seriados-atualizacoes.js"
       ],
@@ -4423,11 +4423,11 @@
       "status": 200,
       "finalUrl": "https://you.ubc.ca/applying-ubc/requirements/international-high-schools/",
       "etag": "",
-      "lastModified": "Tue, 15 Dec 2026 19:09:02 GMT",
+      "lastModified": "Wed, 16 Dec 2026 16:35:20 GMT",
       "contentLength": "",
       "disponivel": true,
       "erro": "",
-      "assinatura": "42b347bd2afc318865ca",
+      "assinatura": "108f5633fef463c06d16",
       "arquivos": [
         "estude-no-exterior.html"
       ],
