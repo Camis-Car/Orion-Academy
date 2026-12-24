@@ -1,6 +1,6 @@
 # Pendências de fontes oficiais
 
-Verificação automática: 2026-12-23T16:57:43.678Z.
+Verificação automática: 2026-12-24T16:55:51.085Z.
 
 ## Itens para revisão editorial
 
@@ -8,25 +8,23 @@ Verificação automática: 2026-12-23T16:57:43.678Z.
   - Referência no projeto: estude-no-exterior.html
 - Mudança detectada: https://admission.princeton.edu/apply/first-year-application (HTTP 404)
   - Referência no projeto: estude-no-exterior.html
-- Mudança detectada: https://admission.stanford.edu/apply/first-year/ (HTTP 200)
+- Mudança detectada: https://admissions.cornell.edu/apply/first-year-applicants (HTTP 200)
   - Referência no projeto: estude-no-exterior.html
 - Mudança detectada: https://admissions.dartmouth.edu/apply/first-year-applicants (HTTP 403)
   - Referência no projeto: estude-no-exterior.html
-- Mudança detectada: https://admissions.duke.edu/apply/
+- Mudança detectada: https://admissions.duke.edu/apply/ (HTTP 200)
   - Referência no projeto: estude-no-exterior.html
 - Mudança detectada: https://admissions.umich.edu/apply/first-year-applicants (HTTP 403)
   - Referência no projeto: estude-no-exterior.html
+- Mudança detectada: https://admissions.yale.edu/apply (HTTP 200)
+  - Referência no projeto: estude-no-exterior.html
 - Mudança detectada: https://alunos.uminho.pt/PT/candidatos/estudantesinternacionais/Paginas/ConcursoEspecialEI.aspx (HTTP 200)
   - Referência no projeto: estude-no-exterior.html
-- Mudança detectada: https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf (HTTP 403)
-  - Referência no projeto: alimentacao-e-estudos.html, menu-links.js
 - Mudança detectada: https://ciencias.ulisboa.pt/estudante-internacional/candidaturas-licenciaturas (HTTP 200)
   - Referência no projeto: estude-no-exterior.html
 - Mudança detectada: https://college.harvard.edu/admissions/apply/first-year-applicants (HTTP 200)
   - Referência no projeto: estude-no-exterior.html
-- Mudança detectada: https://concursos.marinha.mil.br/soldado-fuzileiro-naval.html (HTTP 206)
-  - Referência no projeto: calendario-vestibulando.js, plano-estudos-dados.js
-- Mudança detectada: https://cvu.uem.br/programacao.html
+- Mudança detectada: https://cvu.uem.br/programacao.html (HTTP 200)
   - Referência no projeto: calendario-vestibulando.js
 - Mudança detectada: https://emec.mec.gov.br/emec/nova-index/ (HTTP 403)
   - Referência no projeto: faculdades-publicas.html, menu-links.js
@@ -44,25 +42,17 @@ Verificação automática: 2026-12-23T16:57:43.678Z.
   - Referência no projeto: cronometro-estudos.html
 - Mudança detectada: https://noticias.unb.br/component/agenda/agenda/5691 (HTTP 200)
   - Referência no projeto: calendario-vestibulando.js
-- Mudança detectada: https://portal.ufvjm.edu.br/a-universidade/formas-de-ingresso/sasi/2025 (HTTP 200)
-  - Referência no projeto: vestibulares-seriados.html
-- Mudança detectada: https://portal.ufvjm.edu.br/noticias/2026-periodo-eleitoral/sasi-2026-inscricoes-abertas-para-vestibular-seriado-da-ufvjm (HTTP 200)
-  - Referência no projeto: notas-vestibulares-seriados.js
-- Mudança detectada: https://processodeingresso.upe.pe.gov.br/ (HTTP 200)
+- Mudança detectada: https://processodeingresso.upe.pe.gov.br/
   - Referência no projeto: notas-vestibulares-seriados.js, vestibulares-seriados.html
 - Mudança detectada: https://prograd.ufabc.edu.br/sisu (HTTP 200)
   - Referência no projeto: listas-espera-rj.html
 - Mudança detectada: https://programmes.polytechnique.edu/en/bachelor/admissions/admissions-criteria-and-procedure (HTTP 200)
   - Referência no projeto: estude-no-exterior.html
-- Mudança detectada: https://proreitoria.uea.edu.br/proplan/?page_id=731
+- Mudança detectada: https://proreitoria.uea.edu.br/proplan/?page_id=731 (HTTP 200)
   - Referência no projeto: notas-vestibulares-seriados.js, vestibulares-seriados.html
-- Mudança detectada: https://provaopaulistaseriado.vunesp.com.br/ (HTTP 403)
-  - Referência no projeto: listas-espera-rj.html, notas-vestibulares-seriados.js
 - Mudança detectada: https://satsuite.collegeboard.org/sat/dates-deadlines (HTTP 200)
   - Referência no projeto: calendario-vestibulando.js
-- Mudança detectada: https://study.ed.ac.uk/undergraduate/applying (HTTP 200)
-  - Referência no projeto: estude-no-exterior.html
-- Mudança detectada: https://u-paris.fr/en/
+- Mudança detectada: https://u-paris.fr/en/ (HTTP 200)
   - Referência no projeto: estude-no-exterior.html
 - Mudança detectada: https://ufam.edu.br/noticias/7891-ufam-lanca-editais-das-etapas-1-2-e-3-do-processo-seletivo-continuo-psc.html (HTTP 200)
   - Referência no projeto: calendario-vestibulando.js, notas-vestibulares-seriados.js, vestibulares-seriados.html
@@ -76,9 +66,9 @@ Verificação automática: 2026-12-23T16:57:43.678Z.
   - Referência no projeto: listas-espera-rj.html
 - Mudança detectada: https://www.admissions.caltech.edu/apply/first-year-applicants (HTTP 200)
   - Referência no projeto: estude-no-exterior.html
-- Mudança detectada: https://www.bresil.campusfrance.org/candidatura-via-campus-france (HTTP 200)
-  - Referência no projeto: estude-no-exterior.html
 - Mudança detectada: https://www.bresil.campusfrance.org/graduacao-franca (HTTP 200)
+  - Referência no projeto: estude-no-exterior.html
+- Mudança detectada: https://www.bresil.campusfrance.org/tipos-de-formacao (HTTP 200)
   - Referência no projeto: estude-no-exterior.html
 - Mudança detectada: https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents.html (HTTP 200)
   - Referência no projeto: estude-no-exterior.html
@@ -86,10 +76,6 @@ Verificação automática: 2026-12-23T16:57:43.678Z.
   - Referência no projeto: estude-no-exterior.html
 - Mudança detectada: https://www.cardiff.ac.uk/study/undergraduate/applying (HTTP 403)
   - Referência no projeto: estude-no-exterior.html
-- Mudança detectada: https://www.commonapp.org/apply/first-year-students/ (HTTP 200)
-  - Referência no projeto: estude-no-exterior.html
-- Mudança detectada: https://www.comuns.uerj.br/sala-de-imprensa/vestibular (HTTP 200)
-  - Referência no projeto: plano-sisu.html
 - Mudança detectada: https://www.concordia.ca/admissions/undergraduate/apply.html (HTTP 200)
   - Referência no projeto: estude-no-exterior.html
 - Mudança detectada: https://www.essec.edu/en/program/global-bba/ (HTTP 404)
@@ -104,11 +90,13 @@ Verificação automática: 2026-12-23T16:57:43.678Z.
   - Referência no projeto: estude-no-exterior.html
 - Mudança detectada: https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/programas/bolsas-e-auxilios/eixos-de-atuacao/bolsa-permanencia (HTTP 200)
   - Referência no projeto: painel-bolsas.html
-- Possível chamada ou lista de espera: https://www.gov.br/mec/
+- Possível chamada ou lista de espera: https://www.gov.br/mec/ (HTTP 206)
   - Referência no projeto: acompanhamentos-nacional.js
-- Mudança detectada: https://www.gov.br/mec/pt-br/assuntos/es/sistema-de-selecao-unificada-sisu (HTTP 404)
+- Mudança detectada: https://www.gov.br/mec/pt-br/acesso-a-informacao/perguntas-frequentes/fundo-de-financiamento-estudantil-fies
+  - Referência no projeto: painel-bolsas.html
+- Mudança detectada: https://www.gov.br/mec/pt-br/assuntos/es/sistema-de-selecao-unificada-sisu
   - Referência no projeto: calendario-vestibulando.js
-- Mudança detectada: https://www.gov.br/mec/pt-br/prouni/prouni (HTTP 206)
+- Mudança detectada: https://www.gov.br/mec/pt-br/prouni/prouni
   - Referência no projeto: painel-bolsas.html
 - Mudança detectada: https://www.gov.br/ufcg/pt-br/assuntos/noticias/2026/fevereiro/ufcg-publica-lista-de-espera-do-sisu-2026 (HTTP 200)
   - Referência no projeto: listas-espera-rj.html
@@ -118,10 +106,12 @@ Verificação automática: 2026-12-23T16:57:43.678Z.
   - Referência no projeto: estude-no-exterior.html
 - Mudança detectada: https://www.hec.edu/en/bachelor-data-society-organizations (HTTP 404)
   - Referência no projeto: estude-no-exterior.html
-- Mudança detectada: https://www.ifsp.edu.br/sisu2026 (HTTP 202)
+- Mudança detectada: https://www.ifsp.edu.br/sisu2026 (HTTP 403)
   - Referência no projeto: listas-espera-rj.html
 - Mudança detectada: https://www.ime.eb.mil.br/ (HTTP 200)
   - Referência no projeto: calendario-vestibulando.js, carreiras-militares.html, plano-estudos-dados.js
+- Mudança detectada: https://www.ingresso.ufscar.br/pt-br/ingresso-na-graduacao/sisu (HTTP 200)
+  - Referência no projeto: listas-espera-rj.html
 - Mudança detectada: https://www.kcl.ac.uk/study/undergraduate/how-to-apply (HTTP 200)
   - Referência no projeto: estude-no-exterior.html
 - Mudança detectada: https://www.marinha.mil.br/ciaga/ (HTTP 403)
@@ -134,15 +124,17 @@ Verificação automática: 2026-12-23T16:57:43.678Z.
   - Referência no projeto: estude-no-exterior.html
 - Mudança detectada: https://www.ox.ac.uk/admissions/undergraduate/courses/admissions-requirements/international-qualifications (HTTP 403)
   - Referência no projeto: estude-no-exterior.html
-- Mudança detectada: https://www.pas.uem.br/faq.html
+- Mudança detectada: https://www.pas.uem.br/faq.html (HTTP 200)
   - Referência no projeto: notas-vestibulares-seriados.js, vestibulares-seriados.html
-- Mudança detectada: https://www.qmul.ac.uk/undergraduate/apply/ (HTTP 200)
+- Mudança detectada: https://www.sfu.ca/students/admission/apply.html (HTTP 200)
   - Referência no projeto: estude-no-exterior.html
 - Mudança detectada: https://www.sheffield.ac.uk/undergraduate/apply (HTTP 200)
   - Referência no projeto: estude-no-exterior.html
 - Mudança detectada: https://www.sisu.ufg.br/ (HTTP 200)
   - Referência no projeto: listas-espera-rj.html
 - Mudança detectada: https://www.sorbonne-universite.fr/en/education/study-sorbonne-university/degree-seeking-students/international-application-and/campus (HTTP 200)
+  - Referência no projeto: estude-no-exterior.html
+- Mudança detectada: https://www.southampton.ac.uk/study/undergraduate/apply.page (HTTP 404)
   - Referência no projeto: estude-no-exterior.html
 - Mudança detectada: https://www.ucalgary.ca/future-students/undergraduate/apply (HTTP 200)
   - Referência no projeto: estude-no-exterior.html
@@ -154,55 +146,53 @@ Verificação automática: 2026-12-23T16:57:43.678Z.
   - Referência no projeto: estude-no-exterior.html
 - Mudança detectada: https://www.ucl.ac.uk/prospective-students/undergraduate/applying-ucl (HTTP 404)
   - Referência no projeto: estude-no-exterior.html
-- Mudança detectada: https://www.uerj.br/noticia/uerj-abre-inscricoes-para-o-2o-exame-de-qualificacao-do-vestibular-estadual-2027-prazo-termina-no-dia-7-de-agosto/ (HTTP 200)
-  - Referência no projeto: calendario-vestibulando.js
-- Mudança detectada: https://www.uerj.br/noticia/vestibular-uerj-2027-inscricoes-para-1o-exame-de-qualificacao-vao-ate-7-5-prova-sera-aplicada-em-junho/ (HTTP 200)
-  - Referência no projeto: calendario-vestibulando.js
 - Mudança detectada: https://www.ufam.edu.br/noticias/7529-proeg-divulga-calendario-de-matricula-da-2-chamada-da-lista-de-espera-do-sisu-2026.html (HTTP 200)
   - Referência no projeto: listas-espera-rj.html
-- Mudança detectada: https://www.undergraduate.study.cam.ac.uk/apply (HTTP 200)
-  - Referência no projeto: estude-no-exterior.html
 - Mudança detectada: https://www.unioeste.br/portal/publicacoes-do-ingresso/publicacoes-vestibular-2027 (HTTP 200)
   - Referência no projeto: calendario-vestibulando.js
 - Mudança detectada: https://www.unioeste.br/portal/vestibular/publicacoes-seriado (HTTP 200)
   - Referência no projeto: notas-vestibulares-seriados.js, vestibulares-seriados.html
-- Mudança detectada: https://www.unirio.br/caeg/sisu-sistema-de-selecao-unificada-1/lista-de-espera-1
+- Mudança detectada: https://www.unirio.br/caeg/sisu-sistema-de-selecao-unificada-1/lista-de-espera-1 (HTTP 200)
   - Referência no projeto: listas-espera-rj.html
-- Mudança detectada: https://www.unirio.br/caeg/sisu-sistema-de-selecao-unificada-1/Termo_adesao_UNIRIO_2026.pdf
+- Mudança detectada: https://www.unirio.br/caeg/sisu-sistema-de-selecao-unificada-1/Termo_adesao_UNIRIO_2026.pdf (HTTP 200)
   - Referência no projeto: sisu-2026-ofertas-uff-unirio.js
+- Mudança detectada: https://www.unistra.fr/en/study (HTTP 200)
+  - Referência no projeto: estude-no-exterior.html
+- Mudança detectada: https://www.univ-amu.fr/en/public/international-students
+  - Referência no projeto: estude-no-exterior.html
 - Mudança detectada: https://www.universite-paris-saclay.fr/en/admissions/applying-undergraduate-programmes (HTTP 200)
   - Referência no projeto: estude-no-exterior.html
 - Mudança detectada: https://www.uottawa.ca/study/undergraduate-studies/application (HTTP 404)
   - Referência no projeto: estude-no-exterior.html
 - Mudança detectada: https://www.up.pt/portal/pt/estudar/estudantes-internacionais/concurso-especial/ (HTTP 200)
   - Referência no projeto: estude-no-exterior.html
-- Mudança detectada: https://www.youtube.com/watch?v=1ALSKOrQWX0 (HTTP 204)
+- Mudança detectada: https://www.youtube.com/watch?v=1ALSKOrQWX0 (HTTP 200)
   - Referência no projeto: guia-enem.html
-- Mudança detectada: https://www.youtube.com/watch?v=3KIIX1sdj4w (HTTP 204)
+- Mudança detectada: https://www.youtube.com/watch?v=3KIIX1sdj4w (HTTP 200)
   - Referência no projeto: guia-enem.html
-- Mudança detectada: https://www.youtube.com/watch?v=5GiIF2hWE8g (HTTP 204)
+- Mudança detectada: https://www.youtube.com/watch?v=5GiIF2hWE8g (HTTP 200)
   - Referência no projeto: guia-enem.html
-- Mudança detectada: https://www.youtube.com/watch?v=68cFmKRqgtI (HTTP 204)
+- Mudança detectada: https://www.youtube.com/watch?v=68cFmKRqgtI (HTTP 200)
   - Referência no projeto: guia-enem.html
-- Mudança detectada: https://www.youtube.com/watch?v=8-vLxm6vvEA (HTTP 204)
+- Mudança detectada: https://www.youtube.com/watch?v=8-vLxm6vvEA (HTTP 200)
   - Referência no projeto: guia-enem.html
-- Mudança detectada: https://www.youtube.com/watch?v=cuHddXfinDE (HTTP 204)
+- Mudança detectada: https://www.youtube.com/watch?v=cuHddXfinDE (HTTP 200)
   - Referência no projeto: guia-enem.html
-- Mudança detectada: https://www.youtube.com/watch?v=d__RCcsbpd0 (HTTP 204)
+- Mudança detectada: https://www.youtube.com/watch?v=d__RCcsbpd0 (HTTP 200)
   - Referência no projeto: guia-enem.html
-- Mudança detectada: https://www.youtube.com/watch?v=D5ji5gb-ULQ (HTTP 204)
+- Mudança detectada: https://www.youtube.com/watch?v=D5ji5gb-ULQ (HTTP 200)
   - Referência no projeto: guia-enem.html
-- Mudança detectada: https://www.youtube.com/watch?v=evqLeiHT3d8 (HTTP 204)
+- Mudança detectada: https://www.youtube.com/watch?v=evqLeiHT3d8 (HTTP 200)
   - Referência no projeto: guia-enem.html
-- Mudança detectada: https://www.youtube.com/watch?v=JrcWjNQDSfo (HTTP 204)
+- Mudança detectada: https://www.youtube.com/watch?v=JrcWjNQDSfo (HTTP 200)
   - Referência no projeto: guia-enem.html
-- Mudança detectada: https://www.youtube.com/watch?v=PH-IVcNZ4As (HTTP 204)
+- Mudança detectada: https://www.youtube.com/watch?v=PH-IVcNZ4As (HTTP 200)
   - Referência no projeto: guia-enem.html
-- Mudança detectada: https://www.youtube.com/watch?v=RIo3ow9TIiA (HTTP 204)
+- Mudança detectada: https://www.youtube.com/watch?v=RIo3ow9TIiA (HTTP 200)
   - Referência no projeto: guia-enem.html
-- Mudança detectada: https://www.youtube.com/watch?v=Rtm0cVmEwfM (HTTP 204)
+- Mudança detectada: https://www.youtube.com/watch?v=Rtm0cVmEwfM (HTTP 200)
   - Referência no projeto: guia-enem.html
-- Mudança detectada: https://www2.gov.pt/pt/servicos/pedir-um-visto-de-residencia-para-estudo-intercambio-de-estudantes-estagio-profissional-ou-voluntariado
+- Mudança detectada: https://www2.gov.pt/pt/servicos/pedir-um-visto-de-residencia-para-estudo-intercambio-de-estudantes-estagio-profissional-ou-voluntariado (HTTP 502)
   - Referência no projeto: estude-no-exterior.html
 - Mudança detectada: https://www3.unicentro.br/vestibular/category/destaques/destaques-pac/ (HTTP 200)
   - Referência no projeto: vestibulares-seriados-atualizacoes.js
